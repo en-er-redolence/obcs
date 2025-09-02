@@ -1,0 +1,89 @@
+body {
+    font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.main-sidebar {
+    background-color: #d35400 !important; /* dark orange */
+}
+
+.main-sidebar .nav-link,
+.main-sidebar .brand-link,
+.main-sidebar .nav-header {
+    color: #fff !important;
+}
+
+.main-sidebar .nav-icon {
+    color: #fff !important;
+}
+
+button,
+input[type="submit"],
+input[type="button"],
+a.btn {
+    background-color: #d35400;     /* dark orange */
+    color: white;                  /* text color */
+    border: none;                  /* no border */
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+    text-decoration: none;         /* remove underline from <a> */
+}
+
+/* Hover effect */
+button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover,
+a.btn:hover {
+    background-color: #e67e22;     /* lighter orange */
+    color: white;
+}
+
+/* Optional: Disabled buttons */
+button:disabled,
+input[type="submit"]:disabled,
+input[type="button"]:disabled,
+a.btn.disabled {
+    background-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    margin-bottom: 1rem;
+    background-color: #fff;
+    color: #333;
+}
+
+/* Header style */
+table thead {
+    background-color: #d35400; /* dark orange */
+    color: #fff;
+}
+
+/* Row style */
+table tbody tr {
+    border-bottom: 1px solid #ddd;
+}
+
+/* Hover effect */
+table tbody tr:hover {
+    background-color: #fdf2e6; /* light orange hover */
+}
+
+/* Cell padding and border */
+table th,
+table td {
+    padding: 10px 12px;
+    text-align: left;
+}
+
+/* Zebra striping (optional) */
+table tbody tr:nth-child(odd) {
+    background-color: #fcfcfc;
+}

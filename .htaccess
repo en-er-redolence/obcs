@@ -1,0 +1,8 @@
+RewriteEngine on
+
+# Redirect root URL to frontend/web/
+RewriteRule ^$ frontend/web/ [L]
+
+# Redirect all non-backend paths to frontend/web
+RewriteCond %{REQUEST_URI} !^/obcs/backend
+RewriteRule ^(.*)$ frontend/web/$1 [L] 
